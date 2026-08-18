@@ -1,0 +1,56 @@
+.coord-page {
+  padding-top: var(--header-height);
+}
+
+.coord-hero {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.coord-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 65% 20%;
+}
+
+.coord-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(41, 39, 37, 0.45) 0%, rgba(41, 39, 37, 0.1) 60%, transparent 90%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 80px;
+  color: var(--color-white);
+}
+
+.coord-hero-overlay .slide-tag {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  color: var(--color-dusty-rose);
+}
+
+.coord-hero-overlay h1 {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.coord-hero-overlay p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.coord-products {
+  padding: 80px 0 100px;
+}
+
+.coord-products .product-grid {
+  grid-template-columns: repeat(4, 1fr);
+}

@@ -1,0 +1,154 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-height);
+  background: var(--color-white);
+  z-index: 500;
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--color-charcoal);
+  flex-shrink: 0;
+}
+
+.nav {
+  height: 100%;
+}
+
+.nav > ul {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-item {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  margin: 0 16px;
+}
+
+.nav-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-charcoal);
+  letter-spacing: 0.3px;
+  padding: 8px 0;
+  transition: color 0.2s ease;
+}
+
+.nav-item:hover .nav-link {
+  color: var(--color-dusty-rose-dark);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  background: var(--color-white);
+  box-shadow: 0 12px 24px rgba(41, 39, 37, 0.08);
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease, opacity 0.4s ease;
+}
+
+.nav-item:hover .dropdown {
+  max-height: 320px;
+  opacity: 1;
+}
+
+.dropdown ul {
+  padding: 16px 20px;
+  text-align: left;
+}
+
+.dropdown li + li {
+  margin-top: 14px;
+}
+
+.dropdown a {
+  font-size: 14px;
+  color: var(--color-charcoal);
+  transition: color 0.2s ease;
+}
+
+.dropdown a:hover {
+  color: var(--color-dusty-rose-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.text-menu {
+  font-size: 13px;
+  color: var(--color-charcoal);
+}
+
+.text-menu:hover {
+  color: var(--color-dusty-rose-dark);
+}
+
+.icon-btn {
+  color: var(--color-charcoal);
+  display: flex;
+  align-items: center;
+}
+
+.icon-btn:hover {
+  color: var(--color-dusty-rose-dark);
+}
+
+.icon-text-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-charcoal);
+  font-size: 13px;
+}
+
+.icon-text-btn:hover {
+  color: var(--color-dusty-rose-dark);
+}
+
+.badge-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: var(--color-dusty-rose);
+  color: var(--color-white);
+  font-style: normal;
+  font-size: 10px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

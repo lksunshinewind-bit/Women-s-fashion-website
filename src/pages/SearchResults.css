@@ -1,0 +1,29 @@
+.search-results-page {
+  padding-top: calc(var(--header-height) + 56px);
+  padding-bottom: 120px;
+  min-height: 60vh;
+}
+
+.search-results-page .product-grid {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 40px;
+}
+
+.search-empty {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.search-empty-msg {
+  font-size: 16px;
+  color: var(--color-warm-gray);
+  margin-bottom: 80px;
+}
+
+.search-empty .section-title {
+  margin-bottom: 0;
+}
+
+.search-empty .product-grid {
+  text-align: left;
+}
